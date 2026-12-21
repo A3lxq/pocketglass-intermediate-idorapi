@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriftwoodPay Business</string>
+    <string name="backend_base_url">http://10.0.2.2:5000</string>
+    <!-- offline-mode token signing: lets the app mint a short-lived local
+         session if the backend is briefly unreachable mid-approval -->
+    <string name="offline_jwt_secret">dwp-offline-9f3e-sign</string>
+</resources>
